@@ -268,6 +268,15 @@ svg {
 .welcome-copy .text-python { color: #916d00; }
 .welcome-copy .text-sublime { color: #b45b00; }
 .welcome-copy .text-spring { color: #387d32; }
+.welcome-copy .text-optiver { color: #c62f00; }
+/* Optiver's triangle, cropped from the original logo and set after the name. */
+.optiver-name { white-space: nowrap; }
+.optiver-mark {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.64em;
+  margin-left: 0.12em;
+}
 .portrait-window {
   border: 1px solid #111;
   padding: 3px;
