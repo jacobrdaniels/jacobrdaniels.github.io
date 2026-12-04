@@ -6,9 +6,6 @@ const PROFILE = {
   location: "",
 };
 
-for (const el of document.querySelectorAll("[data-year]")) {
-  el.textContent = new Date().getFullYear();
-}
 if (PROFILE.location.trim()) {
   for (const el of document.querySelectorAll("[data-location]")) {
     el.textContent = PROFILE.location;

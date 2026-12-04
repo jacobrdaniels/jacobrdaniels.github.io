@@ -9,7 +9,7 @@ A static personal website inspired by the original Macintosh: an icon directory,
 - `projects.html`: SkyWater Pump Interface capstone, followed by Portfolio Analyzer, Build4Good John Street Pokerbot, and Skutor.
 - `contact.html`: click-to-reveal email and a note pointing to the social links in the sidebar.
 - `styles.css`: shared Macintosh layout, responsive styles, and print styles.
-- `script.js`: email reveal, optional location, footer year, and back-to-top behavior.
+- `script.js`: email reveal, optional location, and back-to-top behavior.
 - `telemetry.js`: lightweight page-view and link-click logging to the Cloudflare Worker, enabled only on the production hostname.
 - `.github/telemetry/`: separately deployed Cloudflare Worker, private D1 log, password sign-in, tests and operations documentation. The Pages artifact excludes this directory.
 
