@@ -273,9 +273,11 @@ svg {
 .optiver-name { white-space: nowrap; }
 .optiver-mark {
   display: inline-block;
-  width: 0.6em;
-  height: 0.64em;
-  margin-left: 0.12em;
+  /* Capital letters are 7 of the font's 16 pixel rows; match that height. */
+  width: 0.41em;
+  height: 0.4375em;
+  margin-left: 0.0625em;
+  vertical-align: baseline;
 }
 .portrait-window {
   border: 1px solid #111;
