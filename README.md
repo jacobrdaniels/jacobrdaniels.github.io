@@ -39,6 +39,8 @@ The previous eight-style gallery is preserved in `style-atlas/index.html`. The s
 
 ## Deployment
 
-The existing `.github/workflows/static.yml` deploys the repository root to GitHub Pages when `master` is pushed. Use the explicit `index.html` URL if a browser has cached the former custom-domain redirect.
+`.github/workflows/static.yml` deploys to GitHub Pages when `master` is pushed. It does not publish the repository root directly: `.github/scripts/build_site.py` first copies the site into `_site`, converts every PNG and JPEG there to WebP (PNGs losslessly, JPEGs at quality 80), and points the relative image references in the copied HTML and CSS at the WebP files. The repository keeps the original images and the pages keep referencing them, so local preview needs no build. To add an image, commit a PNG or JPEG and reference it as usual. An image whose WebP would not be smaller is published unchanged, the originals are published too, and absolute URLs such as the social preview image are left alone. A failed conversion fails the deploy and leaves the live site on the previous version.
+
+To reproduce the published copy locally, install Pillow and run `python3 .github/scripts/build_site.py _site`. Use the explicit `index.html` URL if a browser has cached the former custom-domain redirect.
 
 The private telemetry table is at https://stats.jrdaniels.net/. The password verifier is a Cloudflare secret; no login secret is embedded in the static site. See `.github/telemetry/README.md` for limits, retention, tests, and deployment.
