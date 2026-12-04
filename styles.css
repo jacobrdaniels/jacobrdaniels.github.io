@@ -270,12 +270,12 @@ svg {
 .welcome-copy .text-spring { color: #387d32; }
 .welcome-copy .text-summer { color: #a86a00; }
 .welcome-copy .text-optiver { color: #c62f00; }
-/* Optiver's triangle, cropped from the original logo and set after the name. */
+/* Optiver's triangle (assets/optiver-mark.svg), set after the name. */
 .optiver-name { white-space: nowrap; }
 .optiver-mark {
   display: inline-block;
   /* Capital letters are 7 of the font's 16 pixel rows; match that height. */
-  width: 0.41em;
+  width: 0.4223em;
   height: 0.4375em;
   margin-left: 0.0625em;
   vertical-align: baseline;
